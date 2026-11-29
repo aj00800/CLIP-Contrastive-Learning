@@ -1,0 +1,10 @@
+Metric,Baseline,Full FT,LoRA
+Test Loss,1.7359,0.296,0.371
+i2t_R@1,52.42,56.92,60.42
+i2t_R@5,79.5,83.67,85.58
+t2i_R@1,50.0,58.08,60.17
+t2i_R@5,79.17,84.25,85.0
+Trainable Params,0,151277313.0,491520.0
+Trainable %,0.0,100.0,0.32
+Training Time (s),N/A,112.9,83.5
+Checkpoint (MB),N/A,580.6,5.4
