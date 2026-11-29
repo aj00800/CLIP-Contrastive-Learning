@@ -57,7 +57,3 @@ CLIP-Fine-Tuning-Assignment/
 
 - **Better generalization with LoRA:** On 2,000 training pairs, LoRA achieved higher test-set retrieval recall than Full Fine-Tuning across all R@1 and R@5 metrics while avoiding overfitting.
 - **Massive efficiency gains:** LoRA trained only **0.32%** of the parameters, ran ~26% faster (`83.5s` vs. `112.9s`), and produced a checkpoint over **100× smaller** (`5.4 MB` vs. `580.6 MB`).
-
-## Checkpoints
-
-- **Google Drive Link (`full_finetuned/` and `clip_lora/`):** `[Paste your Google Drive share link here]`
